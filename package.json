@@ -20,14 +20,17 @@
     "security:fix": "npm audit fix"
   },
   "devDependencies": {
-    "vite": "^6.2.7",
-    "vitest": "^3.1.1",
-    "jsdom": "^26.1.0",
-    "@testing-library/dom": "^10.4.0",
-    "eslint": "^8.0.0",
-    "htmlhint": "^1.0.0",
-    "prettier": "^3.0.0",
-    "stylelint": "^15.0.0",
-    "svgo": "^3.0.0"
+    "@eslint/js": "^10.0.1",
+    "@testing-library/dom": "^10.4.2",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "htmlhint": "^1.9.2",
+    "jsdom": "^31.3.0",
+    "prettier": "^3.10.3",
+    "stylelint": "^18.2.0",
+    "stylelint-config-standard": "^41.1.0",
+    "svgo": "^3.3.5",
+    "vite": "^6.4.6",
+    "vitest": "^3.2.7"
   }
 }
