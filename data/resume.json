@@ -1,6 +1,7 @@
 {
   "about": {
-    "personalStatement": "DevOps engineer at Waystar, working on platform engineering, CI/CD and secure delivery on Kubernetes. Previously a senior DevOps engineer at Ericsson, where he led Backstage plugin development for the developer portal, owned product security scanning, and ran a GenAI coding-assistant pilot that was adopted company-wide."
+    "photo": "./images/headshot.webp",
+    "personalStatement": "DevOps engineer at Waystar, where I administer the Claude Code platform, lead the migration of teams onto Harness and Google Cloud, and run the GitHub organisation. I build with the Model Context Protocol in my own time: servers, templates and tools that give language models safe access to real systems. Previously a Senior DevOps Engineer at Ericsson, leading Backstage plugin development, product security scanning and a GenAI coding-assistant pilot that was adopted company-wide."
   },
   "skills": [
     { "name": "Kubernetes / Helm", "icon": "fas fa-dharmachakra" },

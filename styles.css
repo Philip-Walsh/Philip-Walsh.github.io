@@ -14,7 +14,11 @@
   --accent-2: #4fd1c5;
   --border: rgb(233 237 242 / 10%);
   --shadow: 0 1px 2px rgb(0 0 0 / 30%), 0 12px 32px rgb(0 0 0 / 35%);
-  --texture-opacity: 18%;
+  --texture-opacity: 22%;
+  --glass: rgb(255 255 255 / 4%);
+  --glass-strong: rgb(255 255 255 / 7%);
+  --glass-edge: inset 0 1px 0 rgb(255 255 255 / 8%);
+  --glow: 0 0 0 1px rgb(242 184 75 / 35%), 0 14px 40px rgb(242 184 75 / 12%);
   --skeleton-bg: rgb(233 237 242 / 6%);
   --skeleton-shine: rgb(233 237 242 / 12%);
   --display: "Space Grotesk", "Segoe UI", sans-serif;
@@ -128,7 +132,54 @@ p {
 }
 
 .neon-container {
-  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: -3;
+  pointer-events: none;
+  overflow: hidden;
+  background-image: url("https://www.transparenttextures.com/patterns/cartographer.png");
+  background-attachment: fixed;
+  opacity: 1;
+}
+
+.neon-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgb(var(--bg-rgb) / 90%);
+}
+
+.neon-glow {
+  position: absolute;
+  inset: -20%;
+  background:
+    radial-gradient(
+      40rem 40rem at 20% 20%,
+      rgb(242 184 75 / 10%),
+      transparent 60%
+    ),
+    radial-gradient(
+      36rem 36rem at 85% 70%,
+      rgb(79 209 197 / 9%),
+      transparent 60%
+    ),
+    radial-gradient(
+      30rem 30rem at 50% 110%,
+      rgb(242 184 75 / 6%),
+      transparent 60%
+    );
+  filter: blur(40px);
+  animation: drift 28s ease-in-out infinite alternate;
+}
+
+@keyframes drift {
+  from {
+    transform: translate3d(-2%, -1%, 0) scale(1);
+  }
+
+  to {
+    transform: translate3d(2%, 2%, 0) scale(1.06);
+  }
 }
 
 /* Floating controls */
@@ -803,5 +854,78 @@ footer {
   .job .period,
   .education-item .period {
     padding-top: 0;
+  }
+}
+
+/* Glass surfaces and lighting */
+
+.skill-item,
+.project-card,
+.codepen-card,
+.rec-card,
+.cert-list li,
+.job,
+.education-item {
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--glass-edge), var(--shadow);
+}
+
+.skill-item:hover,
+.project-card:hover,
+.codepen-card:hover,
+.rec-card:hover {
+  background: var(--glass-strong);
+  box-shadow: var(--glass-edge), var(--glow);
+}
+
+.section h2 {
+  text-shadow: 0 0 24px rgb(242 184 75 / 12%);
+}
+
+/* About with headshot */
+
+.about-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 16rem;
+  gap: 3rem;
+  align-items: start;
+}
+
+.about-photo {
+  margin: 0;
+  position: relative;
+}
+
+.about-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 1rem;
+  border: 1px solid var(--border);
+  box-shadow:
+    var(--glass-edge),
+    var(--shadow),
+    0 0 60px rgb(242 184 75 / 10%);
+}
+
+.about-photo::after {
+  content: "";
+  position: absolute;
+  inset: -0.75rem;
+  z-index: -1;
+  border-radius: 1.5rem;
+  background: radial-gradient(closest-side, rgb(79 209 197 / 14%), transparent);
+  filter: blur(14px);
+}
+
+@media (width <= 48rem) {
+  .about-content {
+    grid-template-columns: 1fr;
+  }
+
+  .about-photo {
+    max-width: 14rem;
   }
 }
