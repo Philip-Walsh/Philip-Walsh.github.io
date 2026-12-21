@@ -356,6 +356,12 @@ main {
   padding-bottom: 2rem;
 }
 
+.section > .eyebrow {
+  font-size: 0.95rem;
+  letter-spacing: 0.22em;
+  margin-bottom: 2.25rem;
+}
+
 .section {
   max-width: var(--measure);
   margin: 0 auto;
@@ -863,9 +869,7 @@ footer {
 .project-card,
 .codepen-card,
 .rec-card,
-.cert-list li,
-.job,
-.education-item {
+.cert-list li {
   background: var(--glass);
   backdrop-filter: blur(10px);
   box-shadow: var(--glass-edge), var(--shadow);
@@ -877,8 +881,4 @@ footer {
 .rec-card:hover {
   background: var(--glass-strong);
   box-shadow: var(--glass-edge), var(--glow);
-}
-
-.section h2 {
-  text-shadow: 0 0 24px rgb(242 184 75 / 12%);
 }
