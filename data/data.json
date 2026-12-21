@@ -2,11 +2,20 @@
   "projects": {
     "selectedWork": [
       {
-        "title": "terminal-qr",
-        "description": "C# CLI that renders QR codes in the terminal with Unicode block characters. xUnit tests, GitHub Actions CI and a published Docker image.",
-        "technologies": ["C#", ".NET 8", "xUnit", "Docker"],
+        "title": "weathernode",
+        "description": "Express service exposing live weather over REST and MCP, with database caching to reduce upstream API calls.",
+        "technologies": ["TypeScript", "Express", "MCP", "Helm"],
         "links": {
-          "github": "https://github.com/Philip-Walsh/terminal-qr"
+          "github": "https://github.com/Philip-Walsh/weathernode"
+        },
+        "image": "./images/projects/weathernode.webp"
+      },
+      {
+        "title": "mcp",
+        "description": "Python MCP server template with STDIO and streamable HTTP transports, Docker image and GitHub template repo. The starting point for the Hugging Face MCP servers.",
+        "technologies": ["Python", "MCP", "Docker"],
+        "links": {
+          "github": "https://github.com/Philip-Walsh/mcp"
         }
       },
       {
@@ -18,21 +27,12 @@
         }
       },
       {
-        "title": "devkit",
-        "description": "Python CLI that builds, scans, signs and produces SBOMs for container images in one command.",
-        "technologies": ["Python", "Docker", "Trivy", "SBOM"],
+        "title": "terminal-qr",
+        "description": "C# CLI that renders QR codes in the terminal with Unicode block characters. xUnit tests, GitHub Actions CI and a published Docker image.",
+        "technologies": ["C#", ".NET 8", "xUnit", "Docker"],
         "links": {
-          "github": "https://github.com/Philip-Walsh/devkit"
+          "github": "https://github.com/Philip-Walsh/terminal-qr"
         }
-      },
-      {
-        "title": "weathernode",
-        "description": "Express service exposing live weather over REST and MCP, with database caching to reduce upstream API calls.",
-        "technologies": ["TypeScript", "Express", "MCP", "Helm"],
-        "links": {
-          "github": "https://github.com/Philip-Walsh/weathernode"
-        },
-        "image": "./images/projects/weathernode.webp"
       },
       {
         "title": "wordsIK",
