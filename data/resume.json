@@ -27,8 +27,11 @@
       "period": "2026 - Present",
       "location": "Louisville, KY area",
       "responsibilities": [
-        "TODO: platform or CI/CD outcome (scope, system, measurable result).",
-        "TODO: security or reliability outcome."
+        "Administer the enterprise AI-assisted development platform (Claude Code): access, managed policy, security controls and enablement for engineering teams.",
+        "Lead the migration of application teams onto Harness, standardising build, test, security-scan and deployment stages across the CI/CD estate.",
+        "Drive cloud migration workstreams, moving services and their delivery pipelines onto Google Cloud Platform with Kubernetes and Helm.",
+        "Administer the GitHub organisation: repository provisioning, access governance, branch protection and Actions policy.",
+        "Deploy and operate production workloads on GCP, owning release automation, environment configuration and rollout safety."
       ]
     },
     {
