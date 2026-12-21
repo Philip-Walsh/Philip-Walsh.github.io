@@ -1,15 +1,11 @@
 // Import modules
 import { initializeNavigation } from "./js/navigation.js";
-import { setupThemeToggle } from "./js/theme.js";
 import { initializeScrollEffects } from "./js/scroll-effects.js";
 import { initializeMobileNav } from "./js/mobile-nav.js";
 
 // Initialize the application when DOM is fully loaded
 document.addEventListener("DOMContentLoaded", () => {
   console.log("Philip Walsh Portfolio initialized");
-
-  // Initialize theme first to prevent flash of unstyled content
-  setupThemeToggle();
 
   // Initialize navigation functionality
   initializeNavigation();
@@ -115,6 +111,7 @@ async function loadAllData() {
     loadEducation(resumeData.education);
     loadAccomplishments(resumeData.accomplishments);
     loadCodepens(projectsData.codepens);
+    loadRecommendations(projectsData.recommendations);
   } catch (error) {
     console.error("Error loading data:", error);
     showErrorState();
@@ -280,15 +277,9 @@ function loadAccomplishments(accomplishments) {
   const accomplishmentsGrid = document.querySelector(".accomplishments-grid");
   if (accomplishmentsGrid && accomplishments) {
     accomplishmentsGrid.innerHTML = `
-      <article class="accomplishment-item">
-        <h3>
-          <i class="fas fa-certificate" aria-hidden="true"></i>
-          <span>Certifications</span>
-        </h3>
-        <ul>
-          ${accomplishments.certifications.map((cert) => `<li>${cert}</li>`).join("")}
-        </ul>
-      </article>
+      <ul class="cert-list">
+        ${accomplishments.certifications.map((cert) => `<li>${cert}</li>`).join("")}
+      </ul>
     `;
   }
 }
@@ -315,6 +306,36 @@ function loadCodepens(codepens) {
       )
       .join("");
   }
+}
+
+// Function to load recommendations
+function loadRecommendations(recommendations) {
+  const container = document.getElementById("recommendations-container");
+  if (!container || !recommendations) return;
+  const labels = {
+    podcasts: "Podcast",
+    books: "Book",
+    videoChannels: "Channel",
+    learningResources: "Learning",
+  };
+  const items = Object.entries(recommendations).flatMap(([category, list]) =>
+    list.map((item) => ({ ...item, category })),
+  );
+  container.innerHTML = items
+    .map(
+      (item) => `
+      <a class="rec-card" href="${item.url}" target="_blank" rel="noopener noreferrer">
+        <span class="rec-image"><img src="${item.image}" alt="" loading="lazy" width="96" height="96" /></span>
+        <span class="rec-body">
+          <span class="rec-kind">${labels[item.category] || item.category}${item.platform ? ` · ${item.platform}` : ""}</span>
+          <span class="rec-title">${item.title}</span>
+          ${item.author ? `<span class="rec-author">${item.author}</span>` : ""}
+          <span class="rec-description">${item.description}</span>
+        </span>
+      </a>
+    `,
+    )
+    .join("");
 }
 
 // Function to show error state

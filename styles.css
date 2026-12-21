@@ -1,30 +1,6 @@
 /* Philip Walsh portfolio */
 
 :root {
-  color-scheme: light dark;
-
-  --bg: #f6f3ec;
-  --bg-rgb: 246 243 236;
-  --surface: #fffdf8;
-  --surface-2: #efebe2;
-  --ink: #17202b;
-  --ink-dim: #5b6675;
-  --accent: #b45309;
-  --accent-soft: rgb(180 83 9 / 10%);
-  --accent-2: #0f766e;
-  --border: rgb(23 32 43 / 12%);
-  --shadow: 0 1px 2px rgb(23 32 43 / 6%), 0 8px 24px rgb(23 32 43 / 6%);
-  --texture-opacity: 55%;
-  --display: "Space Grotesk", "Segoe UI", sans-serif;
-  --sans: inter, "Segoe UI", system-ui, sans-serif;
-  --mono: "JetBrains Mono", "SFMono-Regular", consolas, monospace;
-  --gutter: clamp(1.25rem, 6vw, 6rem);
-  --measure: 68rem;
-  --skeleton-bg: rgb(23 32 43 / 6%);
-  --skeleton-shine: rgb(23 32 43 / 12%);
-}
-
-[data-theme="dark"] {
   color-scheme: dark;
 
   --bg: #0e141c;
@@ -41,6 +17,11 @@
   --texture-opacity: 18%;
   --skeleton-bg: rgb(233 237 242 / 6%);
   --skeleton-shine: rgb(233 237 242 / 12%);
+  --display: "Space Grotesk", "Segoe UI", sans-serif;
+  --sans: inter, "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", "SFMono-Regular", consolas, monospace;
+  --gutter: clamp(1.25rem, 6vw, 6rem);
+  --measure: 68rem;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -152,10 +133,10 @@ p {
 
 /* Floating controls */
 
-.theme-toggle,
 .mobile-nav-toggle {
   position: fixed;
   top: 1rem;
+  right: 1rem;
   z-index: 150;
   width: 2.75rem;
   height: 2.75rem;
@@ -166,35 +147,16 @@ p {
   color: var(--ink);
   font-size: 1rem;
   cursor: pointer;
-  display: grid;
+  display: none;
   place-items: center;
   transition:
     border-color 0.2s,
     transform 0.2s;
 }
 
-.theme-toggle {
-  right: 1rem;
-}
-
-.theme-toggle:hover,
 .mobile-nav-toggle:hover {
   border-color: var(--accent);
   transform: translateY(-1px);
-}
-
-.theme-toggle .moon-icon,
-[data-theme="dark"] .theme-toggle .sun-icon {
-  display: none;
-}
-
-[data-theme="dark"] .theme-toggle .moon-icon {
-  display: block;
-}
-
-.mobile-nav-toggle {
-  right: 4.25rem;
-  display: none;
 }
 
 .mobile-nav-toggle .fa-times,
@@ -574,50 +536,28 @@ main {
   color: var(--ink-dim);
 }
 
-/* Certifications */
+/* Credentials */
 
-.accomplishments-grid {
+.cert-list {
   display: grid;
-  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
+  gap: 0.75rem 2.5rem;
+  max-width: 56rem;
 }
 
-.accomplishment-item {
-  padding: 1.5rem;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 0.75rem;
-}
-
-.accomplishment-item h3 {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  margin-bottom: 1rem;
-  font-size: 1.05rem;
-}
-
-.accomplishment-item h3 i {
-  color: var(--accent-2);
-}
-
-.accomplishment-item ul {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
-  gap: 0.6rem 2rem;
-}
-
-.accomplishment-item li {
-  padding-left: 1rem;
+.cert-list li {
   position: relative;
+  padding: 0.6rem 0 0.6rem 1.25rem;
+  border-bottom: 1px solid var(--border);
 }
 
-.accomplishment-item li::before {
+.cert-list li::before {
   content: "";
   position: absolute;
   left: 0;
-  top: 0.7em;
-  width: 0.4rem;
-  height: 0.4rem;
+  top: 1.25em;
+  width: 0.45rem;
+  height: 0.45rem;
   border-radius: 999px;
   background: var(--accent);
 }
@@ -650,6 +590,85 @@ main {
   display: flex;
   flex-wrap: wrap;
   gap: 0.4rem;
+}
+
+/* Recommendations */
+
+#recommendations-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
+  gap: 1rem;
+}
+
+.rec-card {
+  display: grid;
+  grid-template-columns: 5rem 1fr;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  color: var(--ink);
+  transition:
+    transform 0.2s,
+    border-color 0.2s;
+}
+
+.rec-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+  text-decoration: none;
+}
+
+.rec-image {
+  display: block;
+  width: 5rem;
+  height: 5rem;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  background: var(--surface-2);
+}
+
+.rec-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.rec-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+}
+
+.rec-kind {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.rec-title {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.rec-author {
+  color: var(--ink-dim);
+  font-size: 0.9rem;
+}
+
+.rec-description {
+  color: var(--ink-dim);
+  font-size: 0.9rem;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
 }
 
 /* Footer */
