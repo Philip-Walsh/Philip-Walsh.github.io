@@ -122,14 +122,10 @@ async function loadAllData() {
 function loadAbout(about) {
   const aboutContent = document.querySelector(".about-content");
   if (aboutContent && about) {
-    const photo = about.photo
-      ? `<figure class="about-photo"><img src="${about.photo}" alt="Philip Walsh" width="960" height="1280" loading="lazy" /></figure>`
-      : "";
     aboutContent.innerHTML = `
       <section class="personal-statement">
         <p>${about.personalStatement}</p>
       </section>
-      ${photo}
     `;
   }
 }
