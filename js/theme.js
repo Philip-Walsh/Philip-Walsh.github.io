@@ -29,7 +29,7 @@ function initializeTheme() {
   let savedTheme = null;
 
   try {
-    savedTheme = localStorage.getItem(THEME_KEY);
+    savedTheme = window.localStorage.getItem(THEME_KEY);
   } catch (e) {
     console.warn("Unable to access localStorage:", e);
   }
@@ -56,7 +56,7 @@ function initializeTheme() {
     document.documentElement.setAttribute("data-theme", initialTheme);
 
     try {
-      localStorage.setItem(THEME_KEY, initialTheme);
+      window.localStorage.setItem(THEME_KEY, initialTheme);
     } catch (e) {
       console.warn("Unable to save theme to localStorage:", e);
     }
@@ -76,7 +76,7 @@ function toggleTheme() {
 
   // Save theme preference
   try {
-    localStorage.setItem(THEME_KEY, newTheme);
+    window.localStorage.setItem(THEME_KEY, newTheme);
   } catch (e) {
     console.warn("Unable to save theme to localStorage:", e);
   }
