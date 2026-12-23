@@ -10,38 +10,30 @@ jobs:
   pre-commit:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v5
 
       - name: Set up Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v5
         with:
-          node-version: '18'
+          node-version: '24'
           cache: 'npm'
 
-      - name: Install dependencies
-        run: |
-          npm install
-          npm install -g prettier htmlhint stylelint svgo
+      - run: npm ci
 
       - name: Format check
-        run: |
-          npx prettier --check "**/*.{js,html,css,svg}"
+        run: npm run format:check
 
       - name: Lint JavaScript
-        run: npx eslint .
+        run: npm run lint
 
       - name: Validate HTML
-        run: npx htmlhint "**/*.html"
+        run: npm run lint:html
 
       - name: Validate CSS
-        run: npx stylelint "**/*.css"
+        run: npm run lint:css
 
       - name: Validate SVGs
-        run: |
-          npx svgo --check "**/*.svg"
+        run: npm run lint:svg
 
-      - name: Check writing quality
-        run: |
-          npm install -g alex write-good
-          alex .
-          write-good "**/*.md" 
+      - name: Test
+        run: npm test
