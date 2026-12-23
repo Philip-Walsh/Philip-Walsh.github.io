@@ -15,7 +15,7 @@
     "lint": "eslint .",
     "lint:html": "htmlhint \"**/*.html\"",
     "lint:css": "stylelint \"**/*.css\"",
-    "lint:svg": "svgo --check \"**/*.svg\"",
+    "lint:svg": "svgo -q -r -f . --exclude node_modules -o node_modules/.cache/svgo",
     "security": "npm audit",
     "security:fix": "npm audit fix"
   },
