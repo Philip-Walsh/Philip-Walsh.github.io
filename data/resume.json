@@ -1,165 +1,115 @@
 {
   "about": {
-    "personalStatement": "Versatile software engineer with a strong background in DevOps, cloud-native development, and secure software solutions. Committed to delivering impactful projects, driving technical excellence, and collaborating with innovative teams on cutting-edge software engineering initiatives."
+    "personalStatement": "DevOps engineer at Waystar: Claude Code platform administration, Harness and Google Cloud migrations, and the GitHub organisation. Formerly Senior DevOps Engineer at Ericsson. I build MCP servers and tooling in my own time."
   },
   "skills": [
+    { "name": "Kubernetes / Helm", "icon": "fas fa-dharmachakra" },
     {
-      "name": "JavaScript / TypeScript",
-      "icon": "fab fa-js"
+      "name": "CI/CD: Harness, GitHub Actions, Jenkins",
+      "icon": "fas fa-code-branch"
     },
+    { "name": "AWS / GCP", "icon": "fas fa-cloud" },
+    { "name": "Terraform", "icon": "fas fa-layer-group" },
+    { "name": "Docker", "icon": "fab fa-docker" },
+    { "name": "Python", "icon": "fab fa-python" },
+    { "name": "C# / .NET", "icon": "fas fa-hashtag" },
+    { "name": "TypeScript / Node.js", "icon": "fab fa-node-js" },
+    { "name": "Security scanning & SBOM", "icon": "fas fa-shield-alt" },
     {
-      "name": "Python",
-      "icon": "fab fa-python"
-    },
-    {
-      "name": "React / Angular",
-      "icon": "fab fa-react"
-    },
-    {
-      "name": "Node.js",
-      "icon": "fab fa-node-js"
-    },
-    {
-      "name": "Docker",
-      "icon": "fab fa-docker"
-    },
-    {
-      "name": "Kubernetes / Helm",
-      "icon": "fas fa-cube"
-    },
-    {
-      "name": "Jenkins",
-      "icon": "fab fa-jenkins"
-    },
-    {
-      "name": "Spinnaker",
-      "icon": "fas fa-spinner"
-    },
-    {
-      "name": "MongoDB / PostgreSQL / SQL",
-      "icon": "fas fa-database"
-    },
-    {
-      "name": "Backstage",
-      "icon": "fas fa-layer-group"
+      "name": "Observability: Prometheus, Grafana",
+      "icon": "fas fa-chart-line"
     }
   ],
   "experience": [
     {
+      "title": "DevOps Engineer",
+      "company": "Waystar",
+      "period": "2026 - Present",
+      "location": "Louisville, KY area",
+      "responsibilities": [
+        "Administer the enterprise AI-assisted development platform (Claude Code): access, managed policy, security controls and enablement for engineering teams.",
+        "Lead the migration of application teams onto Harness, standardising build, test, security-scan and deployment stages across the CI/CD estate.",
+        "Drive cloud migration workstreams, moving services and their delivery pipelines onto Google Cloud Platform with Kubernetes and Helm.",
+        "Administer the GitHub organisation: repository provisioning, access governance, branch protection and Actions policy.",
+        "Deploy and operate production workloads on GCP, owning release automation, environment configuration and rollout safety."
+      ]
+    },
+    {
       "title": "Senior DevOps Engineer",
       "company": "Ericsson",
-      "period": "Jan 2025 - Present",
-      "location": "Athlone, Ireland",
+      "period": "2025",
+      "location": "Ireland",
       "responsibilities": [
-        "Led the development of Backstage React plugins for the developer experience portal.",
-        "Led in early adoption pilot testing of GenAi Coding assistant, demonstrating the tool to all employees including the CEO, leading to adoption throughout the company.",
-        "Acted as Security Master for my team making sure our products and pipelines align with security best practices.",
-        "Developed Vulnerability Analysis scanning of our products, applications and microservices to align EIC product with regulations for american markets.",
-        "Contributed as part of a DevOps Team to build and maintain pipelines and internal tooling for CICD pipelines for cloud native product Ericsson Intelligent Controller (EIC) and RAN automation rApps."
+        "Led development of Backstage React plugins for the developer experience portal.",
+        "Led the early-adoption pilot of a GenAI coding assistant, demonstrating it to all employees including the CEO, leading to company-wide adoption.",
+        "Acted as Security Master for the team, keeping products and pipelines aligned with security best practice.",
+        "Built vulnerability-analysis scanning across products, applications and microservices to meet regulatory requirements for the US market.",
+        "Built and maintained CI/CD pipelines and internal tooling for the cloud-native Ericsson Intelligent Controller (EIC) and RAN automation rApps."
       ]
     },
     {
       "title": "Software Engineer",
       "company": "Ericsson",
-      "period": "Aug 2022 - Jan 2025",
-      "location": "Athlone, Ireland",
+      "period": "2022 - 2025",
+      "location": "Ireland",
       "responsibilities": [
-        "Drove the development of multiple MEAN stack applications.",
-        "Contributed as part of a DevOps Team to build and maintain pipelines and internal tooling for CICD pipelines.",
+        "Drove development of multiple MEAN stack applications.",
+        "Built and maintained CI/CD pipelines and internal tooling as part of the DevOps team.",
         "Implemented security best practices across products and applications."
       ]
     },
     {
       "title": "Trainee Software Engineer",
       "company": "Ericsson",
-      "period": "June 2021 - Aug 2022",
-      "location": "Athlone, Ireland",
+      "period": "2021 - 2022",
+      "location": "Ireland",
       "responsibilities": [
-        "Assisted in the development of MEAN stack applications.",
-        "Supported the DevOps team with pipeline maintenance and tooling.",
+        "Developed MEAN stack applications and supported pipeline maintenance and tooling.",
         "Learned security best practices and vulnerability scanning techniques."
       ]
     },
     {
-      "title": "Science and Math Teacher",
-      "company": "SABIS International School Choueifat",
-      "period": "2018 - 2019",
-      "location": "Sulimaniyah, Kurdistan",
+      "title": "Earlier career",
+      "company": "",
+      "period": "2013 - 2019",
+      "location": "",
       "responsibilities": [
-        "Ensured student comprehension through effective teaching and support, maintaining discipline and providing necessary resources.",
-        "Collaborated with colleagues to deliver a concise and timely curriculum, optimizing lesson effectiveness and engagement."
-      ]
-    },
-    {
-      "title": "English Teacher",
-      "company": "Feinschule English Academy",
-      "period": "2017 - 2018",
-      "location": "Daegu, Korea",
-      "responsibilities": [
-        "Taught English as a second language to Korean students aged 3-14, delivering 4-8 daily classes focusing on grammar, listening, writing, and speaking skills."
-      ]
-    },
-    {
-      "title": "Kayak Instructor",
-      "company": "NUIG Kayak Club",
-      "period": "Oct 2012 - Aug 2016",
-      "location": "Galway, Ireland",
-      "responsibilities": [
-        "Trained new instructors to lead sessions and complete coaching certificates.",
-        "Organized kayak sessions, events and competitions."
-      ]
-    },
-    {
-      "title": "Camp Counsellor",
-      "company": "Camp Androscoggin",
-      "period": "June - Aug 2013",
-      "location": "Maine, USA",
-      "responsibilities": [
-        "Provided counseling and support for resident campers aged 8-14.",
-        "Conducted canoe and kayak courses for residents during their stay."
+        "Taught science and English abroad and coached kayaking before moving into software."
       ]
     }
   ],
   "education": [
     {
-      "degree": "M.Sc Software Engineering",
-      "institution": "Athlone Institute of Technology",
+      "degree": "M.Sc. Applied Software Engineering",
+      "institution": "Technological University of the Shannon (formerly Athlone IT)",
       "period": "2020 - 2021",
       "details": [
-        "Studied Object Oriented Java programming, Agile software development, Databases, Networking and Cloud Computing.",
-        "Final Grade: Second Class Honours"
+        "Object-oriented Java, agile software development, databases, networking and cloud computing."
       ]
     },
     {
-      "degree": "H.Dip Applied Computer Technologies",
+      "degree": "H.Dip. Applied Computer Technologies",
       "institution": "University College Cork",
       "period": "2019 - 2020",
       "details": [
-        "Studied Web Development, Systems organization, Multimedia, Programming and Relational Databases"
+        "Web development, systems organisation, programming and relational databases."
       ]
     },
     {
-      "degree": "B.Sc Marine Science",
-      "institution": "National University of Ireland Galway",
+      "degree": "B.Sc. Marine Science",
+      "institution": "University of Galway",
       "period": "2012 - 2016",
       "details": [
-        "Attended classes in Botany, Zoology, Microbiology, Statistics and Mathematics.",
-        "Prepared a thesis on Iodine uptake in algae.",
-        "Research used in a paper published in Journal of Phycology. https://doi.org/10.1111/jpy.12606"
+        "Thesis research on iodine uptake in algae, published in the Journal of Phycology (doi:10.1111/jpy.12606)."
       ]
     }
   ],
   "accomplishments": {
     "certifications": [
-      "Kubernetes Administration with Helm Component (Soft: 2021)",
-      "TEFL Certified (The TEFL Academy: 2016)",
-      "Level 4 Kayak Proficiency (Irish Canoe Union: 2014)",
-      "ISTQB Certified Tester, Foundation level (ISTQB: 2021)"
-    ],
-    "leadership": [
-      "River Guide, NUIG Kayak Club - Coached students to Irish Canoe Union level 2. Assessed and rewarded level 2 certificates.",
-      "Kayak Instructor, SKC Kayak Club - Instructed trainee coaches to pass instructor Assessment. Taught all ages canoe and kayak skills.",
-      "Lissadell No Limits, Cregg House Sligo - Kayak Instructor and Mentor for the physically disabled and visually impaired."
+      "Kubernetes Administration with Helm (2021)",
+      "ISTQB Certified Tester, Foundation Level (2021)",
+      "Hugging Face MCP Course: Fundamentals (2025)",
+      "Hugging Face MCP Course: Automation in Production (2025)"
     ]
   }
-} 
+}

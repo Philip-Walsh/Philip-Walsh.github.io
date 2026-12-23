@@ -4,7 +4,6 @@
  */
 
 // Variables to track scroll position and glow intensity
-let lastScrollPosition = 0;
 let maxScrollPosition = 0;
 let neonIntensity = 0;
 let prefersReducedMotion = false;
@@ -68,7 +67,6 @@ export function initializeScrollEffects() {
     checkVisibleSections(sections);
 
     // Update last scroll position
-    lastScrollPosition = scrollPosition;
   });
 
   // Trigger initial check

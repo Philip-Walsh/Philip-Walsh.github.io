@@ -1,127 +1,77 @@
 {
   "projects": {
-    "webApps": [
+    "selectedWork": [
       {
-        "title": "Weathernode",
-        "description": "An Express service that provides live data and forecasts over REST and MCP, with built-in database caching to reduce API calls, enabling real-time, context-aware responses for connected LLMs.",
-        "technologies": [
-          "Express",
-          "MCP",
-          "WeatherAPI"
-        ],
+        "title": "weathernode",
+        "description": "Express service exposing live weather over REST and MCP, with database caching to reduce upstream API calls.",
+        "technologies": ["TypeScript", "Express", "MCP", "Helm"],
         "links": {
           "github": "https://github.com/Philip-Walsh/weathernode"
         },
-        "image": "./images/projects/weathernode.png"
+        "image": "./images/projects/weathernode.webp"
       },
       {
-        "title": "MCP Servers",
-        "description": "Python Gradio MCP utilities deployed to Hugging Face enabling tool calling such as base64 encoding / decoding and JSON parsing",
-        "technologies": [
-          "Python",
-          "MCP",
-          "Gradio"
-        ],
+        "title": "mcp",
+        "description": "Python MCP server template with STDIO and streamable HTTP transports, Docker image and GitHub template repo. The starting point for the Hugging Face MCP servers.",
+        "technologies": ["Python", "MCP", "Docker"],
         "links": {
-          "github": "https://huggingface.co/spaces/Philip-Walsh/mcp-server-utils"
-        },
-        "image": "./images/projects/mcp-server-utils.png"
+          "github": "https://github.com/Philip-Walsh/mcp"
+        }
+      },
+      {
+        "title": "recipe-api",
+        "description": "ASP.NET Core API delivered end to end: Docker image, Helm chart and Harness CI/CD pipelines in one repository.",
+        "technologies": [".NET 8", "Helm", "Harness", "Kubernetes"],
+        "links": {
+          "github": "https://github.com/Philip-Walsh/recipe-api"
+        }
+      },
+      {
+        "title": "terminal-qr",
+        "description": "C# CLI that renders QR codes in the terminal with Unicode block characters. xUnit tests, GitHub Actions CI and a published Docker image.",
+        "technologies": ["C#", ".NET 8", "xUnit", "Docker"],
+        "links": {
+          "github": "https://github.com/Philip-Walsh/terminal-qr"
+        }
+      },
+      {
+        "title": "wordsIK",
+        "description": "TypeScript language-learning content toolkit with schema validation and CI. MIT licensed, Hacktoberfest participant.",
+        "technologies": ["TypeScript", "Jest", "GitHub Actions"],
+        "links": {
+          "github": "https://github.com/Philip-Walsh/wordsIK"
+        }
       },
       {
         "title": "Forbidden Ramen",
-        "description": "A modern restaurant app with bill splitting and tipping functionality, built with React and modern CSS.",
-        "technologies": [
-          "React",
-          "CSS",
-          "JavaScript"
-        ],
+        "description": "Restaurant app with bill splitting and tipping, built with Next.js and deployed on Netlify.",
+        "technologies": ["Next.js", "React", "Netlify"],
         "links": {
           "demo": "https://spaghettis.netlify.app/",
           "github": "https://github.com/Philip-Walsh/www.spaghettis"
         },
-        "image": "./images/projects/forbidden-ramen.png"
-      },
-      {
-        "title": "News API (go-app)",
-        "description": "A Go-based web application that allows users to search for news articles using the News API.",
-        "technologies": [
-          "Go",
-          "REST API",
-          "News API"
-        ],
-        "links": {
-          "github": "https://github.com/Philip-Walsh/go-app"
-        },
-        "image": "./images/projects/news-app.png"
-      },
-      {
-        "title": "Weather App",
-        "description": "Real-time global weather updates with a modern UI. Powered by Express, React, and WeatherAPI.",
-        "technologies": [
-          "Express",
-          "React",
-          "WeatherAPI"
-        ],
-        "links": {
-          "github": "https://github.com/Philip-Walsh/weather"
-        },
-        "image": "./images/projects/weather-app.png"
+        "image": "./images/projects/forbidden-ramen.webp"
       }
     ]
   },
   "codepens": [
     {
       "title": "A Range of Choices",
-      "description": "A forbidden ramen restaurant with bill splitting and tipping functionality.",
+      "description": "CSS challenge: a restaurant bill with splitting and tipping.",
       "url": "https://codepen.io/Philip-Walsh/full/VYwaaxE",
-      "embedUrl": "https://codepen.io/Philip-Walsh/full/VYwaaxE",
-      "image": "https://placehold.co/600x400/0D7377/FFFFFF/png?text=Range+of+Choices",
-      "tags": [
-        "CSS",
-        "JavaScript",
-        "Restaurant",
-        "Calculator"
-      ]
+      "tags": ["CSS", "JavaScript"]
     },
     {
       "title": "Glitches",
-      "description": "ChatGPT creepypasta with glitching CSS effects.",
+      "description": "Glitching text effects in pure CSS.",
       "url": "https://codepen.io/Philip-Walsh/full/QwWmWOW",
-      "embedUrl": "https://codepen.io/Philip-Walsh/full/QwWmWOW",
-      "image": "https://placehold.co/600x400/0D7377/FFFFFF/png?text=Glitches",
-      "tags": [
-        "CSS",
-        "Animation",
-        "Horror",
-        "Effects"
-      ]
+      "tags": ["CSS", "Animation"]
     },
     {
       "title": "Bugs - Match 2 Game",
-      "description": "A fun memory matching game with a bug theme.",
+      "description": "A memory matching game.",
       "url": "https://codepen.io/Philip-Walsh/full/ZYEeVXe",
-      "embedUrl": "https://codepen.io/Philip-Walsh/full/ZYEeVXe",
-      "image": "https://placehold.co/600x400/0D7377/FFFFFF/png?text=Bugs+Match+Game",
-      "tags": [
-        "JavaScript",
-        "Game",
-        "Memory",
-        "Interactive"
-      ]
-    },
-    {
-      "title": "Isomorphic Room with Trihedral Vertex",
-      "description": "An isometric 3D illusion created using CSS, designed to simulate a trihedral vertex—a point where three perpendicular planes meet, forming the corner of a room.",
-      "url": "https://codepen.io/Philip-Walsh/full/Jojdmpx",
-      "embedUrl": "https://codepen.io/Philip-Walsh/full/Jojdmpx",
-      "image": "https://placehold.co/600x400/0D7377/FFFFFF/png?text=Isomorphic+Room",
-      "tags": [
-        "CSS",
-        "3D",
-        "Illusion",
-        "Geometry"
-      ],
-      "status": "draft"
+      "tags": ["JavaScript", "Game"]
     }
   ],
   "recommendations": {
